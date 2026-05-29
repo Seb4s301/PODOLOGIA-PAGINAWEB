@@ -286,3 +286,61 @@ footer > p {
     font-size: var(--fs-small);
     opacity: 0.9;
 }
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+}
+
+header, .beneficios, .testimonio, section, .item, .btn-cita, .footer-content, table, nav {
+    animation: fadeInUp 0.9s ease both;
+}
+
+nav a {
+    transition: transform 0.3s ease, color 0.3s ease;
+    position: relative;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 2px;
+    transition: width 0.3s ease, left 0.3s ease;
+}
+
+nav a:hover {
+    transform: translateY(-2px);
+    color: var(--bg-secondary);
+}
+
+nav a:hover::after {
+    width: 100%;
+    left: 0;
+}
+
+section img, .item, .btn-cita, .formulario button, table, td, th, .testimonio {
+    transition: transform 0.35s ease, box-shadow 0.35s ease, background-color 0.35s ease, opacity 0.35s ease;
+}
+
+section:hover, .item:hover, .btn-cita:hover, .testimonio:hover, table:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 30px rgba(107, 74, 58, 0.18);
+}
+
+section img {
+    transition: transform 0.35s ease;
+}
+
+section img:hover {
+    transform: scale(1.03);
+}
