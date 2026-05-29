@@ -35,7 +35,7 @@ body {
 }
 
 header {
-    background: var(--color-titles);
+    background: linear-gradient(135deg, var(--color-titles) 0%, var(--color-subtitles) 100%);
     color: var(--bg-secondary);
     padding: 80px 20px;
     text-align: center;
@@ -59,7 +59,7 @@ header p {
 }
 
 nav {
-    background-color: var(--color-main);
+    background: linear-gradient(90deg, var(--color-main) 0%, var(--color-accent-1) 100%);
     padding: 18px 20px;
     text-align: center;
     position: sticky;
@@ -80,7 +80,7 @@ nav a {
 }
 
 .banner-servicios {
-    background: var(--color-subtitles);
+    background: linear-gradient(135deg, var(--color-subtitles) 0%, var(--color-titles) 100%);
     color: var(--bg-secondary);
     text-align: center;
     padding: 50px 20px;
@@ -129,7 +129,7 @@ table {
 }
 
 thead {
-    background: var(--color-titles);
+    background: linear-gradient(90deg, var(--color-titles) 0%, var(--color-main) 100%);
     color: var(--bg-secondary);
 }
 

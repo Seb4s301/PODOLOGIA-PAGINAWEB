@@ -37,7 +37,7 @@ body {
 }
 
 header {
-    background: var(--color-titles);
+    background: linear-gradient(135deg, var(--color-titles) 0%, var(--color-subtitles) 100%);
     color: var(--bg-secondary);
     padding: 80px 20px;
     text-align: center;
@@ -61,7 +61,7 @@ header p {
 }
 
 nav {
-    background-color: var(--color-main);
+    background: linear-gradient(90deg, var(--color-main) 0%, var(--color-accent-1) 100%);
     padding: 18px 20px;
     text-align: center;
     position: sticky;
@@ -112,7 +112,7 @@ nav a {
 }
 
 .faq-item {
-    background: white;
+    background: linear-gradient(180deg, white 0%, var(--bg-secondary) 100%);
     padding: 40px;
     border-radius: 12px;
     box-shadow: 0 4px 15px rgba(107, 74, 58, 0.08);
@@ -135,7 +135,7 @@ nav a {
 }
 
 footer {
-    background: var(--color-subtitles);
+    background: linear-gradient(90deg, var(--color-subtitles) 0%, var(--color-titles) 100%);
     color: var(--bg-secondary);
     padding: 60px 20px 30px;
     margin-top: 80px;
